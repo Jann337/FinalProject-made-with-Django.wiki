@@ -7,8 +7,10 @@ My goal is:
 * Try to finish it.
 * Get it to working state for demo usage.
 
-[Planned features](https://github.com/Jann337/PythonFinalProject/wiki/Planned-features-to-try-to-finish-the-project-for-learing-process)
+[Fixing bugs](https://github.com/Jann337/PythonFinalProject/wiki/Bug-fixing)
 
-[Fixing problems](https://github.com/Jann337/PythonFinalProject/wiki/Started-fixing-things)
+[Planned features](https://github.com/Jann337/PythonFinalProject/wiki/Planned-features)
+
+
 
 
