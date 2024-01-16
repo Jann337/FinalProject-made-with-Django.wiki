@@ -12,6 +12,7 @@ frontoffice
 backoffice
 * settings page 
 * contacts page
+* register and login, can make a register and login 
 
 
 
