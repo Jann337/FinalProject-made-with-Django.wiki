@@ -12,7 +12,7 @@ frontoffice
 backoffice
 * settings page 
 * contacts page
-* register and login, can make a register and login 
+* register and login, now can start the server and make a register and login 
 
 
 
