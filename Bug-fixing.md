@@ -11,6 +11,7 @@ frontoffice
 
 backoffice
 * settings page 
+* contacts page
 
 
 
